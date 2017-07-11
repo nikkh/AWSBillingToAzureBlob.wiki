@@ -20,4 +20,4 @@ When running as a web job, each application setting should be added to the Appli
 
 # Either way
 
-You will need to add the appropriate settings to your custom settings file or the Application Settings for the App Service.  The settings are described on the Settings page
+You will need to add the appropriate settings to your custom settings file or the Application Settings for the App Service.  The settings are described on the [[Settings|Settings]] page
